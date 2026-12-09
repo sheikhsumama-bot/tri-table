@@ -1,0 +1,91 @@
+{
+ "s": {
+  "n": "Zaika Demo Restaurant",
+  "o": "Demo",
+  "r": 4.5,
+  "v": 120,
+  "wifi": ""
+ },
+ "m": [
+  {
+   "n": "Chicken Burger Deal",
+   "p": 900,
+   "c": "Deals",
+   "k": "deal",
+   "i": "Chicken Burger, Fries, Cold Drink",
+   "e": "",
+   "o": [],
+   "a": [],
+   "t": [
+    "Other"
+   ]
+  },
+  {
+   "n": "Chicken Tikka",
+   "p": 450,
+   "c": "Starters",
+   "k": "item",
+   "e": "Smoky tandoor chicken",
+   "o": [
+    [
+     "Half",
+     250
+    ],
+    [
+     "Full",
+     450
+    ]
+   ],
+   "a": [
+    [
+     "Extra Raita",
+     150
+    ]
+   ],
+   "t": [
+    "Tandoor"
+   ]
+  },
+  {
+   "n": "Paneer Makhani",
+   "p": 320,
+   "c": "Main",
+   "k": "item",
+   "e": "Rich tomato gravy",
+   "o": [],
+   "a": [
+    [
+     "Extra Naan",
+     100
+    ]
+   ],
+   "t": [
+    "Curry"
+   ]
+  },
+  {
+   "n": "Mango Lassi",
+   "p": 180,
+   "c": "Drinks",
+   "k": "item",
+   "e": "Chilled and thick",
+   "o": [],
+   "a": [],
+   "t": [
+    "Drinks"
+   ]
+  },
+  {
+   "n": "Gulab Jamun",
+   "p": 150,
+   "c": "Desserts",
+   "k": "item",
+   "e": "",
+   "o": [],
+   "a": [],
+   "t": [
+    "Dessert"
+   ]
+  }
+ ]
+}
